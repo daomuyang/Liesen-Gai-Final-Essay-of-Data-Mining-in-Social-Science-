@@ -25,7 +25,7 @@
   urlcolor=blue,
   bookmarksnumbered=true,
 }
-\setstretch{1.35}
+\setstretch{1.5}
 \graphicspath{{回归结果/}}
 
 \pagestyle{fancy}
@@ -80,7 +80,10 @@
 
 % —— 目录页（独立，不标页码）——
 \thispagestyle{empty}
+\begingroup
+\setstretch{1.35}
 \tableofcontents
+\endgroup
 \newpage
 
 % —— 正文从引言起重新编页，页码 1 ——
@@ -209,7 +212,7 @@ Y_{it}=\beta_0+\beta_1 did_{it}+\beta_2 treat_i+\beta_3 post_t+\gamma'X_{it}+\mu
 \bottomrule
 \end{tabular}
 \begin{tablenotes}\small
-\item 数据来源：作者基于 CFPS 2018、2020、2022 年计算；完整变量列表见\ref{apptab:desc1}、\ref{apptab:desc2}。
+\item 注：完整变量列表见\ref{apptab:desc1}、\ref{apptab:desc2}。
 \end{tablenotes}
 \end{threeparttable}
 \end{table}
